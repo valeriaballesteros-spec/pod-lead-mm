@@ -8974,6 +8974,28 @@ html body .pill:hover,html body .jump-pill:hover{background:var(--light-blue)!im
 /* Links read like the Help Center's "Explore →" */
 html body .sop-crosslink h3,html body .sop-crosslink .xl-title{color:var(--oxford)}
 
+  /* ── Red timer label explainer ── */
+  .rl{margin:6px 0 18px;color:#092E65;font-family:'Libre Franklin',system-ui,sans-serif}
+  .rl-chips{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 10px}
+  .rl-chip{display:inline-flex;align-items:center;gap:6px;background:#FF7D7E;color:#092E65;font-weight:700;font-size:13px;line-height:1;padding:7px 12px;border-radius:999px}
+  .rl-chip::before{content:"";width:7px;height:7px;border-radius:50%;background:#092E65}
+  .rl-or{font-size:13px;color:#6B6B6B}
+  .rl .rl-lead{font-size:15px;line-height:1.55;margin:0 0 14px;color:#092E65}
+  .rl-pay{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 12px}
+  .rl-col{border-radius:12px;padding:12px 14px;background:#fff;border:1px solid rgba(9,46,101,.14)}
+  .rl-yes{border-top:3px solid #1DB5DA}
+  .rl-no{border-top:3px solid #FF7D7E}
+  .rl .rl-col h5{font-family:'Libre Franklin',system-ui,sans-serif;font-size:13px;font-weight:700;margin:0 0 6px;color:#092E65;letter-spacing:0}
+  .rl .rl-col ul{list-style:none;margin:0;padding:0}
+  .rl .rl-col li{font-size:13.5px;line-height:1.45;margin:0 0 6px;padding-left:16px;position:relative;color:#092E65}
+  .rl .rl-col li:last-child{margin-bottom:0}
+  .rl-yes li::before{content:"✓";position:absolute;left:0;color:#0E8FAE;font-weight:700}
+  .rl-no li::before{content:"×";position:absolute;left:0;color:#D7263D;font-weight:700}
+  .rl-steps{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .rl-step{background:#F7F3EA;border-radius:12px;padding:12px 14px;display:flex;flex-direction:column;gap:4px}
+  .rl-q{font-weight:700;font-size:14px;color:#092E65}
+  .rl-a{font-size:13.5px;line-height:1.45;color:#092E65}
+  @media (max-width:640px){.rl-pay,.rl-steps{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -9550,6 +9572,14 @@ html body .sop-crosslink h3,html body .sop-crosslink .xl-title{color:var(--oxfor
         <span class="hc-icon" aria-hidden="true" style="--hc-c:var(--slate)">#</span>
         <div class="hc-body"><span class="hc-name">#mm-discussions</span><p>Confused about a task, got a quality warning, need a guideline explained?</p></div>
       </a>
+      <div class="home-channel-card reveal">
+        <span class="hc-icon" aria-hidden="true" style="--hc-c:var(--slate)">#</span>
+        <div class="hc-body"><span class="hc-name">#mm-general-task-announcements (private)</span><p>General pool: &#8220;tasks available&#8221; posts for the general task group, so Contributors only hear about tasks they can get.</p></div>
+      </div>
+      <div class="home-channel-card reveal">
+        <span class="hc-icon" aria-hidden="true" style="--hc-c:var(--slate)">#</span>
+        <div class="hc-body"><span class="hc-name">#mm-eval-task-announcements (private)</span><p>Eval pool: &#8220;tasks available&#8221; posts for new eval task groups, so Contributors only hear about tasks they can get.</p></div>
+      </div>
       <a class="home-channel-card reveal" href="https://workada.slack.com/archives/C0B26330P7Z" target="_blank" rel="noopener">
         <span class="hc-icon" aria-hidden="true" style="--hc-c:var(--ink-2)">#</span>
         <div class="hc-body"><span class="hc-name">#mm-pod-leads</span><p>For Pod Leads supporting each other. Not closely monitored by Ops.</p></div>
@@ -9642,8 +9672,8 @@ html body .sop-crosslink h3,html body .sop-crosslink .xl-title{color:var(--oxfor
             <span class="res-body"><span class="res-name">Official Multimango Task Guidelines Log</span><span class="res-sub">For Pod Leads to add official Multimango task guidelines, with no modifications.</span></span>
             <span class="res-arrow">↗</span>
           </a>
-          <a class="res-sublink" href="https://docs.google.com/document/d/1ktK9kora-dXiebprAMZMQmhtkka8ZGyF9mO2uD_LbVE/edit?usp=sharing" target="_blank" rel="noopener">
-            <span class="res-body"><span class="res-name">Task Type Time Limits</span><span class="res-sub">Reference time limits by Multimango task type. Use it to spot Contributors running tasks too fast or too slow.</span></span>
+          <a class="res-sublink" href="https://docs.google.com/spreadsheets/d/1gRayH2l9v5pxczowgxBCL4XWjw8tciVFkMMS6W7xJ04/edit?gid=0#gid=0" target="_blank" rel="noopener">
+            <span class="res-body"><span class="res-name">Task Type Information</span><span class="res-sub">Open MultiMango tasks by pool, with the time limit per item, max per person, and guidelines. Use it to spot Contributors running tasks too fast or too slow.</span></span>
             <span class="res-arrow">↗</span>
           </a>
           <a class="res-sublink" id="res-mm-blocked-review" href="https://docs.google.com/spreadsheets/d/1pD3RHyA6A3IYaJOQ5wjn8qJRKj7MYMdaamMWVuq2tVc/edit?gid=997873275#gid=997873275" target="_blank" rel="noopener">
@@ -10191,7 +10221,7 @@ Glad you're here. Introduce yourself whenever you're ready.</pre>
             <div class="tpl-card">
               <div class="tpl-head"><h4>Second inactivity follow-up (Slack)</h4><button class="tpl-copy" type="button">Copy</button></div>
               <p class="tpl-note">Send if a Contributor hasn't replied to your first check-in.</p>
-              <pre class="tpl-body">Hi [Name], I'm following up on my message from [date], since I haven't heard back from you yet. You haven't been active since [date], and under Workada's inactivity policy, 7 or more days without submitted work and no heads-up to your Pod Lead counts as inactive. I want to make sure everything is okay. Is anything getting in the way of starting your training? Let me know when you get a chance, and I'm happy to help however I can.</pre>
+              <pre class="tpl-body">Hi [Name], I'm following up on my message from [date], since I haven't heard back from you yet. You haven't been active since [date], and under Workada's inactivity policy, 14 or more days in a row without logged task activity and no heads-up to your Pod Lead counts as inactive. I want to make sure everything is okay. Is anything getting in the way of starting your training? Let me know when you get a chance, and I'm happy to help however I can.</pre>
             </div>
             <div class="tpl-card">
               <div class="tpl-head"><h4>Notifying a Contributor going to the Dormant Pod (Slack)</h4><button class="tpl-copy" type="button">Copy</button></div>
@@ -11111,7 +11141,7 @@ Time away
 If you'll be away for 14 or more days, let me know ahead of time.
 
 Technical, timer, or payment issues
-Email support@op.workada.co with your name, your Workada email, a short description of the issue, and screenshots if you can. Support usually replies within 2 business days. If you haven't heard back after 5, send me the ticket number and I'll escalate it.
+Email support@op.workada.co with your name, your Workada email, a short description of the issue, and screenshots if you can. Support usually replies within about 5 business days. If you haven't heard back after 7, send me the ticket number and I'll escalate it.
 
 Please react to this message with ✅ once you've read it so I know you've seen it. Looking forward to working with you!</pre>
           </div>
@@ -11152,7 +11182,7 @@ Time away
 If you'll be away for 14 or more days, let me know ahead of time.
 
 Technical, timer, or payment issues
-Email support@op.workada.co with your name, your Workada email, a short description of the issue, and screenshots if you can. Support usually replies within 2 business days. If you haven't heard back after 5, send me the ticket number and I'll escalate it.
+Email support@op.workada.co with your name, your Workada email, a short description of the issue, and screenshots if you can. Support usually replies within about 5 business days. If you haven't heard back after 7, send me the ticket number and I'll escalate it.
 
 Please react to this message with ✅ once you've read it so I know you've seen it. Looking forward to working with you!</pre>
           </div>
@@ -11389,6 +11419,7 @@ const FAQ = [
   ]},
   {id:"contrib-ref", icon:"06", title:"Contributor reference", subt:"What your Contributors see and ask about, so you can answer without escalating", items:[
     {q:"When does Tasking unlock?", a:"When all 4 Setup tasks are done <b>and</b> training review is approved. Then they log in at workada.com/tasks to see available projects."},
+    {q:"A Contributor's timer shows a red \u201cOnboarding pool\u201d label. What does it mean?", a:"<div class=\"rl\"><div class=\"rl-chips\"><span class=\"rl-chip\">Onboarding pool</span><span class=\"rl-or\">or</span><span class=\"rl-chip\">No open onboarding module</span></div><p class=\"rl-lead\">Their timer is counting against paid onboarding and training time, not regular tasking time.</p><div class=\"rl-pay\"><div class=\"rl-col rl-yes\"><h5>Paid</h5><ul><li>While one of their training modules is open</li><li>Within their paid training hours</li></ul></div><div class=\"rl-col rl-no\"><h5>Not paid</h5><ul><li>When no module is open, like while they wait on a review</li><li>After their paid training hours are used up</li></ul></div></div><div class=\"rl-steps\"><div class=\"rl-step\"><span class=\"rl-q\">Passed calibration?</span><span class=\"rl-a\">Have them stop the timer and start it again.</span></div><div class=\"rl-step\"><span class=\"rl-q\">Still in calibration?</span><span class=\"rl-a\">They keep going. Passing moves them to regular tasking.</span></div></div></div>"},
     {q:"Can Contributors use a VPN, remote desktop, or other tools that hide their location?", a:"No. Remote desktop applications and any tool that hides or changes a Contributor's location, such as a VPN or proxy, are a violation of our community guidelines. Contributors need to task from their own device, from where they actually are. If you suspect a Contributor is using one, document what you see and escalate it to your Pod Lead Coordinator before you act."},
     {q:"A Contributor says the task instructions are unclear. What should they do?", a:"Have them send you a screenshot or hop on a huddle to go over it together."},
     {q:"What do I do about a Contributor running into repeated technical quirks on a project?", a:"First check whether it's a known, expected quirk (many platforms have a few) rather than a new bug. Refreshing or switching to another available task type often resolves it. If something persists across multiple tasks or Contributors, screenshot it, add the task number to the ticket, and report it rather than letting your pod work around it silently."},
