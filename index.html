@@ -9029,6 +9029,7 @@ html body .sop-crosslink h3,html body .sop-crosslink .xl-title{color:var(--oxfor
           <button class="dropdown-item tab dd-project" type="button" data-view="lotus" role="menuitem"><span class="dd-name">Lotus</span><span class="dd-sub">Project playbook and templates</span></button>
           <button class="dropdown-item tab dd-project" type="button" data-view="multi-hop-reasoning" role="menuitem"><span class="dd-name">Multi-hop Reasoning</span><span class="dd-sub">Project playbook and templates</span></button>
           <button class="dropdown-item tab dd-project" type="button" data-view="multimodal-science" role="menuitem"><span class="dd-name">Multimodal Science</span><span class="dd-sub">Project playbook and templates</span></button>
+          <button class="dropdown-item tab dd-project" type="button" data-view="computer-use" role="menuitem"><span class="dd-name">Computer Use</span><span class="dd-sub">Project playbook and templates</span></button>
         </div>
       </div>
       <a class="tab" href="mailto:support@op.workada.co" target="_blank" rel="noopener">Support ↗</a>
@@ -9526,6 +9527,53 @@ html body .sop-crosslink h3,html body .sop-crosslink .xl-title{color:var(--oxfor
   <div class="sec-head"><div class="kicker"><span class="kn">·</span><span class="kl">Project Resources · Your project</span></div><h2>Multimodal Science</h2><p>Project-specific resources for Multimodal Science. For forms, policies, and message templates every Pod Lead uses, open General resources.</p></div>
   <div class="soon">
     <h3>Coming soon</h3>
+  </div>
+</section>
+
+<section class="wrap view" id="view-computer-use" role="region" aria-label="Computer Use">
+  <div class="sec-head"><div class="kicker"><span class="kn">·</span><span class="kl">Project Resources · Your project</span></div><h2>Computer Use</h2><p>Project-specific resources for Computer Use. For forms, policies, and message templates every Pod Lead uses, open General resources.</p></div>
+
+  <div class="sec-head" style="margin-top:28px">
+    <div class="kicker"><span class="kn">01</span><span class="kl">Team &amp; community</span></div>
+    <h2>Where to find your people</h2>
+    <p>Your Pod Lead and reviewer channels come first, followed by the Computer Use project channels, plus your dedicated Pod Lead Experience Specialist.</p>
+  </div>
+  <div class="home-channels-grid">
+      <a class="home-channel-card reveal" href="https://workada.slack.com/archives/C0CLGEG9953" target="_blank" rel="noopener">
+        <span class="hc-icon" aria-hidden="true" style="--hc-c:var(--ink-2)">#</span>
+        <div class="hc-body"><span class="hc-name">#cu-pod-leads</span><p>For Computer Use Pod Leads supporting each other. Not closely monitored by Ops.</p></div>
+      </a>
+      <a class="home-channel-card reveal" href="https://workada.slack.com/archives/C0CK0T05TN3" target="_blank" rel="noopener">
+        <span class="hc-icon" aria-hidden="true" style="--hc-c:var(--slate)">#</span>
+        <div class="hc-body"><span class="hc-name">#computer-use-reviewers</span><p>For Computer Use reviewers: review questions, guidance, and quality discussion.</p></div>
+      </a>
+      <a class="home-channel-card reveal" href="https://workada.slack.com/archives/C0CJ52QD7T5" target="_blank" rel="noopener">
+        <span class="hc-icon" aria-hidden="true" style="--hc-c:var(--accent-text)">#</span>
+        <div class="hc-body"><span class="hc-name">#computer-use-announcements</span><p>Project updates and spec changes. Check regularly.</p></div>
+      </a>
+      <a class="home-channel-card reveal" href="https://workada.slack.com/archives/C0CJ52K4GPM" target="_blank" rel="noopener">
+        <span class="hc-icon" aria-hidden="true" style="--hc-c:var(--muted)">#</span>
+        <div class="hc-body"><span class="hc-name">#computer-use-discussions</span><p>General discussion for the Computer Use project.</p></div>
+      </a>
+      <a class="home-channel-card reveal" href="https://workada.slack.com/archives/C0CJA6MK83U" target="_blank" rel="noopener">
+        <span class="hc-icon" aria-hidden="true" style="--hc-c:var(--accent)">#</span>
+        <div class="hc-body"><span class="hc-name">#computer-use-onboarding</span><p>Onboarding questions and support for new Computer Use Contributors.</p></div>
+      </a>
+  </div>
+
+  <div class="specialist-card reveal res-specialist-card" style="margin-top:20px">
+      <img class="specialist-photo" src="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%20120%22%3E%3Crect%20width%3D%22120%22%20height%3D%22120%22%20fill%3D%22%23092E65%22%2F%3E%3Ctext%20x%3D%2260%22%20y%3D%2260%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22central%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2256%22%20font-weight%3D%22700%22%20fill%3D%22%23fff%22%3EY%3C%2Ftext%3E%3C%2Fsvg%3E" alt="Yuji" />
+      <div class="specialist-info">
+        <span class="specialist-tag">Meet your Pod Lead Experience Specialist</span>
+        <h2>Yuji</h2>
+        <p>Yuji is your main point of contact for feedback and support. Say hi via Slack!</p>
+        <a class="btn accent" href="https://workada.slack.com/team/U0CN8T97XK3" target="_blank" rel="noopener">Say hi on Slack →</a>
+      </div>
+    </div>
+
+  <div class="soon" style="margin-top:28px">
+    <h3>More coming soon</h3>
+    <p>Pod Lead to-dos, message templates, and project resources will live here.</p>
   </div>
 </section>
 
@@ -11594,8 +11642,8 @@ $('#fbBtn').addEventListener('click',()=>openFeedback(''));
 
 /* ===== TABS ===== */
 (function(){
-  const VIEWS=['home','handbook','roster','sop','faq','templates','howto','metrics','resources','resources-main','sheets','video-caption','remedy','multimodal','lotus','multi-hop-reasoning','multimodal-science'];
-  const RESOURCES_PAGES=['resources','resources-main','sheets','video-caption','remedy','multimodal','lotus','multi-hop-reasoning','multimodal-science'];
+  const VIEWS=['home','handbook','roster','sop','faq','templates','howto','metrics','resources','resources-main','sheets','video-caption','remedy','multimodal','lotus','multi-hop-reasoning','multimodal-science','computer-use'];
+  const RESOURCES_PAGES=['resources','resources-main','sheets','video-caption','remedy','multimodal','lotus','multi-hop-reasoning','multimodal-science','computer-use'];
   function showView(name){
     if(!VIEWS.includes(name))name='home';
     document.querySelectorAll('.view').forEach(v=>v.classList.remove('active'));
@@ -11682,7 +11730,7 @@ $('#fbBtn').addEventListener('click',()=>openFeedback(''));
    The additional "coming soon" project resource pages (Remedy, Finance
    Multimodal, Lotus, Multi-hop Reasoning, Multimodal Science) are
    query-param-only routes: ?route=remedy, ?route=multimodal, ?route=lotus,
-   ?route=multi-hop-reasoning, ?route=multimodal-science.
+   ?route=multi-hop-reasoning, ?route=multimodal-science, ?route=computer-use.
 
    Matching a route now also actually navigates to that view on load (via
    showView), not just filters the dropdown menu contents. */
@@ -11706,7 +11754,8 @@ $('#fbBtn').addEventListener('click',()=>openFeedback(''));
     'multimodal':'multimodal',
     'lotus':'lotus',
     'multi-hop-reasoning':'multi-hop-reasoning',
-    'multimodal-science':'multimodal-science'
+    'multimodal-science':'multimodal-science',
+    'computer-use':'computer-use'
   };
   var onlyShow = ROUTE_VIEW[route] || null;
 
