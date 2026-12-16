@@ -571,6 +571,30 @@
   @media (max-width:820px){.ht-groups{columns:1}}
   .nav-dropdown{position:relative}
 
+
+  /* Computer Use page */
+  #view-computer-use .cu-section{margin-top:56px;scroll-margin-top:84px}
+  #view-computer-use .cu-pods{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:20px}
+  #view-computer-use .cu-pod-card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:20px 22px;box-shadow:var(--shadow-sm)}
+  #view-computer-use .cu-pod-card h3{font-family:var(--display);font-weight:700;font-size:19px;color:var(--accent-text);margin:0 0 6px}
+  #view-computer-use .cu-pod-card p{font-size:14.5px;line-height:1.55;color:var(--ink-2);margin:0}
+  #view-computer-use .cu-table-wrap{margin-top:16px;background:var(--surface);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow-sm);overflow:hidden}
+  #view-computer-use .cu-table{width:100%;border-collapse:collapse;font-size:14.5px}
+  #view-computer-use .cu-table th{text-align:left;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);padding:12px 20px;background:var(--accent-soft);border-bottom:1px solid var(--line)}
+  #view-computer-use .cu-table td{padding:12px 20px;border-bottom:1px solid var(--line);color:var(--ink-2)}
+  #view-computer-use .cu-table tr:last-child td{border-bottom:0}
+  #view-computer-use .cu-table td:first-child{font-weight:700;color:var(--ink);white-space:nowrap;width:1%}
+  #view-computer-use .cu-table tr.cu-onb td{background:var(--warn-bg)}
+  #view-computer-use .cu-rhythm{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:24px 28px;box-shadow:var(--shadow-sm);margin-top:20px}
+  #view-computer-use .cu-rhythm ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:14px}
+  #view-computer-use .cu-rhythm li{display:flex;gap:16px;align-items:baseline;font-size:15px;color:var(--ink-2)}
+  #view-computer-use .cu-when{flex:none;min-width:92px;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--accent-text)}
+  #view-computer-use .cu-rhythm a{color:var(--accent-text);font-weight:700;text-decoration:underline;text-underline-offset:2px}
+  #view-computer-use .cu-links{display:flex;flex-direction:column;gap:12px;margin-top:20px}
+  #view-computer-use .cu-ph{margin-top:20px;padding:28px 24px;text-align:center;background:var(--surface);border:1px dashed var(--line-strong);border-radius:18px}
+  #view-computer-use .cu-ph h3{font-family:var(--display);font-weight:600;font-size:19px;margin:0 0 6px}
+  #view-computer-use .cu-ph p{color:var(--muted);font-size:14.5px;max-width:60ch;margin:0 auto}
+  @media(max-width:700px){#view-computer-use .cu-pods{grid-template-columns:1fr}#view-computer-use .cu-rhythm li{flex-direction:column;gap:2px}}
   /* Project Resources: two-level menu + in-page scope switcher */
   .dropdown-menu{min-width:260px}
   .dropdown-menu .dd-label{font-size:10.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.5);margin:6px 12px 2px}
@@ -9571,9 +9595,247 @@ html body .sop-crosslink h3,html body .sop-crosslink .xl-title{color:var(--oxfor
       </div>
     </div>
 
-  <div class="soon" style="margin-top:28px">
-    <h3>More coming soon</h3>
-    <p>Pod Lead to-dos, message templates, and project resources will live here.</p>
+  <div class="cu-section" id="cu-pods">
+    <div class="sec-head">
+      <div class="kicker"><span class="kn">02</span><span class="kl">Pods</span></div>
+      <h2>Onboarding pods and Stable pods</h2>
+      <p>Every Computer Use Contributor starts in an Onboarding pod and moves to the Stable pod that matches their work.</p>
+    </div>
+    <div class="cu-pods">
+      <div class="cu-pod-card"><h3>Onboarding pods</h3><p>Help Contributors get activated, pass to a Stable pod and finish calibration as soon as possible.</p></div>
+      <div class="cu-pod-card"><h3>Stable pods</h3><p>Help Contributors in the pod create excellent tasks.</p></div>
+    </div>
+    <div class="cu-table-wrap">
+      <table class="cu-table">
+        <thead><tr><th scope="col">Pod</th><th scope="col">Focus</th></tr></thead>
+        <tbody>
+          <tr><td>Pod 1</td><td>Business data and CRM</td></tr>
+          <tr><td>Pod 2</td><td>Development and cloud</td></tr>
+          <tr><td>Pod 3</td><td>Design and creative</td></tr>
+          <tr><td>Pod 4</td><td>Website and e-commerce builders</td></tr>
+          <tr><td>Pod 5</td><td>Productivity and project management</td></tr>
+          <tr><td>Pod 6</td><td>Data science, ML, databases and science tools</td></tr>
+          <tr class="cu-onb"><td>Onboarding pods</td><td>Training and mentoring for new Contributors</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="cu-section" id="cu-rhythm">
+    <div class="sec-head">
+      <div class="kicker"><span class="kn">03</span><span class="kl">Weekly rhythm</span></div>
+      <h2>All Hands</h2>
+      <p>The weekly meeting for Computer Use Pod Leads.</p>
+    </div>
+    <div class="cu-rhythm">
+      <ul>
+        <li><span class="cu-when">Tuesday</span><span>At 9am PST the <a href="#cu-dormant">Inactive Contributors sheet</a> refreshes with the new list.</span></li>
+        <li><span class="cu-when">Tuesday</span><span>A doc is sent out. <b>Add your questions to it</b> and they will be answered during All Hands.</span></li>
+        <li><span class="cu-when">Wednesday</span><span><b>All Hands at 12:30pm PST.</b> <a href="http://meet.google.com/rap-vxaf-bic" target="_blank" rel="noopener">Join the meeting</a></span></li>
+        <li><span class="cu-when">Anytime</span><span>The <a href="https://drive.google.com/drive/folders/1exk9yqO9G_JUbyPJY4mwFPMjDQRS_Rux?usp=sharing" target="_blank" rel="noopener">CU Pod Lead folder</a> holds the deck and docs for each meeting.</span></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="cu-section" id="cu-resources">
+    <div class="sec-head">
+      <div class="kicker"><span class="kn">04</span><span class="kl">Resources</span></div>
+      <h2>Resources</h2>
+      <p>The documents you and your Contributors work from on this project.</p>
+    </div>
+    <div class="cu-links">
+    <a class="reslink" id="res-cu-qc" href="https://docs.google.com/spreadsheets/d/1cKTEfMCNv44DkDL-wAGpsr-fNqsBB7sAKf-nslc-h4Y/edit?usp=sharing" target="_blank" rel="noopener">
+      <span class="res-body"><span class="res-name">Computer Use QC Checklist</span><span class="res-sub">The 25 checks every task is graded against, across Environment, Recording, Task, Hours and Tier. Tasks score 1 to 5, and any Critical issue fails the task.</span></span>
+      <span class="res-arrow" aria-hidden="true">↗</span>
+    </a>
+    <a class="reslink" id="res-cu-manual" href="https://docs.google.com/document/d/1dHtI4cR58-u_WDCIbqDaFZI31ygLc8s4cqqXvRxNZuI/edit?usp=sharing" target="_blank" rel="noopener">
+      <span class="res-body"><span class="res-name">Contributor Manual</span><span class="res-sub">What your Contributors read first: how to make a task, tiers and calibration, Bloom and timer setup, and pay. December updates: 15 to 30 minute tasks, unique task signatures, 15% idle limit.</span></span>
+      <span class="res-arrow" aria-hidden="true">↗</span>
+    </a>
+    <a class="reslink" id="res-cu-faq" href="https://contributor-faq.vercel.app/?route=computer-use" target="_blank" rel="noopener">
+      <span class="res-body"><span class="res-name">Contributor FAQ</span><span class="res-sub">Answers to common Contributor questions. Point your pod here before they post in a channel.</span></span>
+      <span class="res-arrow" aria-hidden="true">↗</span>
+    </a>
+    <a class="reslink" id="res-cu-outreach" href="https://docs.google.com/spreadsheets/d/1BZYEEXfmAN4VLKrGw2K67AOjUI241kmPXGFXgZBS5rA/edit?usp=sharing" target="_blank" rel="noopener">
+      <span class="res-body"><span class="res-name">CU Pod Lead Outreach</span><span class="res-sub">Your daily check-in list. Each Pod Lead has a tab listing pod members inactive 3+ days, with a ready-to-send Slack message.</span></span>
+      <span class="res-arrow" aria-hidden="true">↗</span>
+    </a>
+    <a class="reslink" id="res-cu-fraud" href="https://docs.google.com/spreadsheets/d/1IZmy5kw4hkLjdgRv6pZWOKbnG-kO1LhHazD996tzT1E/edit?gid=0#gid=0" target="_blank" rel="noopener">
+      <span class="res-body"><span class="res-name">Computer Use Flag Reports</span><span class="res-sub">Log fraud on the Fraud Reports tab (task ID and reason). Also fill out the Contributor Activity Flags tab to report potential fraud: time milking, remote control use (e.g. Chrome Remote Desktop, AnyDesk, UltraViewer) or an unapproved location.</span></span>
+      <span class="res-arrow" aria-hidden="true">↗</span>
+    </a>
+    <a class="reslink" id="res-cu-pl-drive" href="https://drive.google.com/drive/folders/18rZQweRChd0XdsU-d35nsHPL0b_xKChJ?usp=sharing" target="_blank" rel="noopener">
+      <span class="res-body"><span class="res-name">Pod Lead Resources Drive</span><span class="res-sub">Shared folder of Pod Lead resources for Computer Use.</span></span>
+      <span class="res-arrow" aria-hidden="true">↗</span>
+    </a>
+    <a class="reslink" id="res-cu-allhands-drive" href="https://drive.google.com/drive/folders/1exk9yqO9G_JUbyPJY4mwFPMjDQRS_Rux?usp=sharing" target="_blank" rel="noopener">
+      <span class="res-body"><span class="res-name">Pod Lead All Hands Drive</span><span class="res-sub">The deck and docs for each weekly All Hands meeting.</span></span>
+      <span class="res-arrow" aria-hidden="true">↗</span>
+    </a>
+    </div>
+  </div>
+
+  <div class="cu-section" id="cu-templates">
+    <div class="sec-head">
+      <div class="kicker"><span class="kn">05</span><span class="kl">Message templates</span></div>
+      <h2>Message templates</h2>
+      <p>Copy, fill in the name, and send.</p>
+    </div>
+    <div class="tpl-refbox" style="margin-top:20px">
+      <p><b>Contributor channels to share in your messages</b></p>
+      <p><a href="https://workada.slack.com/archives/C0CJ52QD7T5" target="_blank" rel="noopener">#computer-use-announcements</a>: project updates, spec changes and bonuses.</p>
+      <p><a href="https://workada.slack.com/archives/C0CJ52K4GPM" target="_blank" rel="noopener">#computer-use-discussions</a>: questions and daily threads for the project.</p>
+    </div>
+    <h3 class="tpl-group" style="margin-top:20px">Onboarding &amp; welcome</h3>
+    <div class="tpl-grid" style="margin-top:12px">
+        <div class="tpl-card">
+          <div class="tpl-head"><h4>Welcome message</h4><button class="tpl-copy" type="button">Copy</button></div>
+          <p class="tpl-note">Send right after their account is created.</p>
+          <pre class="tpl-body">Hi [CB Name], welcome to the Pod! I'm [Your Name], your Pod Lead, and I'm looking forward to working with you.
+
+To get started, head to Contributor Resources on your Workada dashboard. It has the guidelines and resources you'll need, and it's kept up to date by the Workada team. Join #computer-use-announcements for project updates and #computer-use-discussions for questions. If you get stuck along the way, message me any time, and we'll work through it together.
+
+Welcome aboard!</pre>
+        </div>
+        <div class="tpl-card">
+          <div class="tpl-head"><h4>New Pod member intro</h4><button class="tpl-copy" type="button">Copy</button></div>
+          <p class="tpl-note">Send when a new Contributor joins your Pod, before they start training.</p>
+          <pre class="tpl-body">Hello, and welcome to the Pod! I'm [Your Name], your Pod Lead, and I'm glad to be working with you. Before you start training, please review my welcome canvas. Drop in to my office hours on [days/time]. Reach out any time with questions, or post them in [pod channel name] and we'll work through them together. For project updates and general questions, join #computer-use-announcements and #computer-use-discussions.</pre>
+        </div>
+        <div class="tpl-card tpl-card--wide">
+          <div class="tpl-head"><h4>Welcome to the Pod pin message</h4><button class="tpl-copy" type="button">Copy</button></div>
+          <p class="tpl-note">Post and pin in your pod channel so every Contributor has the training, calibration and setup rundown in one place.</p>
+          <pre class="tpl-body">📌 **Welcome to the Pod!** @channel
+
+Hi everyone! I'm [Your Name], your Pod Lead. Whether you're new to Workada or already familiar with the process, I'm here to help you get set up, answer your questions and support you along the way.
+
+**Start with the Contributor Manual and FAQ**
+Before you begin, read the Contributor Manual: [link]. The Contributor FAQ answers common questions: [link]. Please bookmark both, since you'll come back to them throughout the project.
+
+**Training**
+Training is on your Workada dashboard. Finish the modules before you move on to calibration.
+
+**Calibration**
+You calibrate once in each app, at the tier you choose: Core or Advanced.
+- Pick only apps you know well. Each one adds a calibration task to your Tasks page.
+- For each app, plan your own task and record 15 to 30 minutes of work in Bloom. You get one try per app, and you can submit another app while a review is pending.
+- An automated review scores your recording first. A score of 3 or higher comes to me, and I'll accept you at Advanced, accept you at Core, send it back for a small fix, or not accept it.
+- A score of 1 or 2 comes back to you with feedback. You can dispute it with a short, specific reason, and a separate reviewer looks at it. You don't need a new recording.
+- If you're confident in your Advanced skills, calibrate at Advanced the first time. You can't recalibrate an app for Advanced later.
+
+**Calibration tips**
+- Pick a workflow that fits 15 to 30 minutes. A short task can still be a complex one, so cut setup and repetition, not depth.
+- Use a sandbox, trial, demo or free account of your own, never a work account, and only fake or sample data.
+- Check the QC checklist before you submit: [link].
+- Keep idle time under 15% of the recording.
+
+**After you pass calibration**
+Once you're accepted in an app, "Start a recording task" appears on your Tasks page. You plan each task yourself, so use the Calibration and task directions tab in the Manual for ideas. If it's missing, refresh the page, and if it's still missing, email support@op.workada.co.
+
+**Staying connected**
+- #computer-use-announcements: project updates, spec changes and bonuses.
+- #computer-use-discussions: questions and daily threads.
+
+I hold office hours every [days/time] ([link]) for questions, calibration feedback and tips, and you're welcome to drop in. If you're stuck or want a second opinion, ask in this channel or DM me. There are no silly questions, especially when you're getting started.
+
+Please react to this message with an emoji once you've read it. I'm looking forward to working with all of you!</pre>
+        </div>
+    </div>
+    <h3 class="tpl-group" style="margin-top:28px">Time logging</h3>
+    <div class="tpl-grid" style="margin-top:12px">
+        <div class="tpl-card">
+          <div class="tpl-head"><h4>Time inquiry</h4><button class="tpl-copy" type="button">Copy</button></div>
+          <p class="tpl-note">Send when a Contributor’s logged hours look out of line with their submitted tasks.</p>
+          <pre class="tpl-body">Hi &lt;name&gt;,
+
+I’m reviewing time logged on Computer Use and wanted to check in with you directly. Since &lt;date&gt; you have logged over &lt;# hours&gt; on the timer and submitted &lt;# of&gt; tasks.
+
+Could you walk me through how you’re spending your time on the project? In particular:
+
+1. What does a typical session look like, from starting the timer to submitting a task?
+2. How long does one task usually take you, and what takes the most time?
+3. Do you ever leave the timer running while you’re away or working on something else?
+
+If anything is getting in your way, like a technical problem or unclear guidelines, tell us and we’ll help.
+
+Please note that logging time that doesn’t reflect actual work on the project may result in removal from the project.
+
+Thank you,</pre>
+        </div>
+    </div>
+    <h3 class="tpl-group" style="margin-top:28px">Inactivity &amp; Dormant Pod</h3>
+    <p class="tpl-note" style="margin:10px 0 12px">The Training, Calibration and Tasking messages match your CU Pod Lead Outreach tab.</p>
+    <div class="tpl-grid">
+        <div class="tpl-card">
+          <div class="tpl-head"><h4>Training</h4><button class="tpl-copy" type="button">Copy</button></div>
+          <p class="tpl-note">For Contributors in an onboarding pod whose last step was joining the pod, accepting the terms or recording consent, submitting training, or failing the training review.</p>
+          <pre class="tpl-body">Hi {name}, checking in to see if anything in training has you stuck. If a module is unclear or something isn't loading right, send me a message and we'll work through it together.</pre>
+        </div>
+        <div class="tpl-card">
+          <div class="tpl-head"><h4>Calibration</h4><button class="tpl-copy" type="button">Copy</button></div>
+          <p class="tpl-note">For Contributors in an onboarding pod whose last step was passing training, confirming their calibration apps, or a calibration attempt.</p>
+          <pre class="tpl-body">Hi {name}, checking in in case calibration has you stuck. If you have questions about the guidelines or want to talk through a previous attempt, send me a message and we'll go over it together.</pre>
+        </div>
+        <div class="tpl-card">
+          <div class="tpl-head"><h4>Tasking</h4><button class="tpl-copy" type="button">Copy</button></div>
+          <p class="tpl-note">For Contributors in a stable pod.</p>
+          <pre class="tpl-body">Hi {name}, checking in to see if anything is getting in the way of tasking. If you've hit a tool issue, unclear guidelines or questions about the work, let me know and I'll help you sort it out.</pre>
+        </div>
+        <div class="tpl-card">
+          <div class="tpl-head"><h4>Inactive Contributor check-in (Slack)</h4><button class="tpl-copy" type="button">Copy</button></div>
+          <p class="tpl-note">Send when someone hasn't started training after setup.</p>
+          <pre class="tpl-body">Hi [Name], I noticed you haven't started training since setting up your Workada account [timeframe] ago, and I wanted to check in. Is anything getting in the way? I'm happy to meet virtually and walk through it together if that helps.</pre>
+        </div>
+        <div class="tpl-card">
+          <div class="tpl-head"><h4>Second inactivity follow-up (Slack)</h4><button class="tpl-copy" type="button">Copy</button></div>
+          <p class="tpl-note">Send if a Contributor hasn't replied to your first check-in.</p>
+          <pre class="tpl-body">Hi [Name], I'm following up on my message from [date], since I haven't heard back from you yet. You haven't been active since [date], and under Workada's inactivity policy, 14 or more days in a row without logged task activity and no heads-up to your Pod Lead counts as inactive. I want to make sure everything is okay. Is anything getting in the way of starting your training? Let me know when you get a chance, and I'm happy to help however I can.</pre>
+        </div>
+        <div class="tpl-card">
+          <div class="tpl-head"><h4>Notifying a Contributor going to the Dormant Pod (Slack)</h4><button class="tpl-copy" type="button">Copy</button></div>
+          <p class="tpl-note">Send if a Contributor hasn't notified you of their absence.</p>
+          <pre class="tpl-body">Hi [Contributor name], you've been inactive for 2 weeks or more, so you'll move to the dormant Pod this Wednesday. You'll be added to its channel automatically, and the steps to become active again are posted there. Once you're active again, you'll return to a Stable Pod the following week. Thank you!</pre>
+        </div>
+    </div>
+    <h3 class="tpl-group" style="margin-top:28px">Retention &amp; celebration</h3>
+    <div class="tpl-grid" style="margin-top:12px">
+        <div class="tpl-card">
+          <div class="tpl-head"><h4>Re-engage a quiet Contributor</h4><button class="tpl-copy" type="button">Copy</button></div>
+          <p class="tpl-note">Reach out before a quiet week turns into a longer absence.</p>
+          <pre class="tpl-body">Hi [Name], I haven't seen you tasking this week and wanted to check in. If something is blocking you or your schedule has changed, let me know and we'll sort it out together.</pre>
+        </div>
+        <div class="tpl-card">
+          <div class="tpl-head"><h4>Weekly QA shoutout</h4><button class="tpl-copy" type="button">Copy</button></div>
+          <p class="tpl-note">Post on Fridays to recognize strong QA results.</p>
+          <pre class="tpl-body">Happy Friday, everyone! 🎉 A big shoutout to [name] for consistently strong QA feedback and a great QA score. Your consistency and care show in your work, [name]!</pre>
+        </div>
+        <div class="tpl-card">
+          <div class="tpl-head"><h4>Appreciation Post Of The Week</h4><button class="tpl-copy" type="button">Copy</button></div>
+          <p class="tpl-note">Post in your pod channel at the end of the week to thank everyone who showed up.</p>
+          <pre class="tpl-body">📌 End-of-week thank you @channel
+Hi everyone! As we wrap up the week, thank you to everyone who joined office hours, a 1:1 or a shadow session. I appreciate the time and effort you put in, and it was great to work through questions together.
+
+My calendar is blocked on [day], but I'll still be on Slack, so reach out any time if you have a question or need help.
+
+On [day], I'll post next week's office hours. These are always optional.
+Have a great weekend, and thank you for the work you put in this week!
+[Your name]</pre>
+        </div>
+    </div>
+  </div>
+
+  <div class="cu-section" id="cu-dormant">
+    <div class="sec-head">
+      <div class="kicker"><span class="kn">06</span><span class="kl">Inactive Contributors</span></div>
+      <h2>Reactivating inactive Contributors</h2>
+      <p>The Inactive Contributors sheet refreshes every Tuesday at 9am PST with the new list of Contributors who are inactive. Pod Leads reach out to them to reactivate them.</p>
+    </div>
+    <div class="cu-links">
+    <a class="reslink" id="res-cu-inactive" href="https://docs.google.com/spreadsheets/d/1AWAAXAcDwaS5A6XU0ycimYLLZoXHlWrMLPkKpyjj6xA/edit?gid=0#gid=0" target="_blank" rel="noopener">
+      <span class="res-body"><span class="res-name">Computer Use Inactive Contributors</span><span class="res-sub">Two tabs: Active pods and Dormant pod. Each row shows the Contributor's pod, Pod Lead, last activity, days inactive and project stage. Updated Tuesdays at 9am PST.</span></span>
+      <span class="res-arrow" aria-hidden="true">↗</span>
+    </a>
+    </div>
   </div>
 </section>
 
